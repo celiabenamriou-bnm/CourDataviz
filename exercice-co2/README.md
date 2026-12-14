@@ -14,13 +14,13 @@ Ces deux graphiques sont **volontairement mal construits**. Ils utilisent le mê
 
 ### A. Émissions totales
 
-![Visualisation naïve A](figures/image1.png)
+![Visualisation naïve A](image1.png)
 
 → Conclusion suggérée : **« la Chine est le problème »**.
 
 ### B. Émissions par habitant
 
-![Visualisation naïve B](figures/image2.png)
+![Visualisation naïve B](image2.png)
 
 → Conclusion suggérée : **« les vrais pollueurs sont les pays du Golfe »**. La Chine n'apparaît même pas.
 
@@ -33,7 +33,7 @@ Ces deux graphiques sont **volontairement mal construits**. Ils utilisent le mê
 
 ## 2. L'effet de la période et de l'échelle
 
-![Pièges d'échelle et de période](figures/image3.png)
+![Pièges d'échelle et de période](image3.png)
 
 - **Période (a vs b)** : sur 10 ans avec un axe tronqué, les émissions françaises semblent « s'effondrer ». Sur 175 ans avec un axe qui part de zéro, on voit une baisse réelle (−53 % depuis 1973), mais lente et ancienne.
 - **Échelle (c vs d)** : l'échelle linéaire montre des **volumes** (la Chine domine). L'échelle logarithmique montre des **taux de croissance** (l'Inde progresse vite, la Chine ralentit). Les deux sont justes, mais ne répondent pas à la même question.
@@ -54,13 +54,13 @@ Ces deux graphiques sont **volontairement mal construits**. Ils utilisent le mê
 
 ### Trois indicateurs, les mêmes pays
 
-![Version améliorée : trois indicateurs](figures/image4.png)
+![Version améliorée : trois indicateurs](image4.png)
 
 La Chine est le 1er émetteur annuel, mais seulement 4ᵉ par habitant. Les États-Unis sont 1ers en cumul historique. L'Inde, 3ᵉ émetteur mondial, reste sous la moyenne mondiale par habitant (2,2 t contre 4,7 t).
 
 ### Évolution par habitant depuis 1950
 
-![Version améliorée : trajectoires](figures/image5.png)
+![Version améliorée : trajectoires](image5.png)
 
 Les pays industrialisés baissent depuis les années 1970-2000. La Chine a dépassé la moyenne mondiale vers 2005 et dépasse aujourd'hui l'Allemagne et le Japon.
 
